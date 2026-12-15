@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[6391,["/pallet-plan/_next/static/chunks/0eog50~01kpo8.js","/pallet-plan/_next/static/chunks/17f2ht9wo-phb.js"],"ViewportBoundary"]
+3:I[6391,["/pallet-plan/_next/static/chunks/0eog50~01kpo8.js","/pallet-plan/_next/static/chunks/17f2ht9wo-phb.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pallet Plan｜棧板裝箱計算工具"}],["$","meta","1",{"name":"description","content":"即時計算紙箱在棧板上的最佳排列、堆疊層數與利用率。"}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"oI-ET1xJ3DAsHX9HPg-0p"}
